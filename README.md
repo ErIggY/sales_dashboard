@@ -31,4 +31,5 @@ Features:
 - Filters for date range, salesperson, and company
 - Form to add new email entries
 
+
 The dashboard opens at http://localhost:8501
